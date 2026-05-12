@@ -1,0 +1,36 @@
+CampusQuery Sample College FAQ
+
+Admissions
+Applications for the 2026-2027 academic year open on May 15, 2026. Students can apply online through the admissions portal, upload academic records, submit identity documents, and pay the application fee. Shortlisted applicants receive counseling instructions by email. The final admission confirmation deadline is July 20, 2026.
+
+Eligibility
+For undergraduate engineering programs, applicants should complete Class 12 or equivalent with Physics, Chemistry, and Mathematics and meet the institute entrance-score requirement. For MBA admission, applicants need a recognized bachelor's degree and a valid aptitude test score. International applicants may be asked for equivalency documents.
+
+Courses and Departments
+The college offers B.Tech programs in Computer Science and Engineering, Artificial Intelligence and Data Science, Information Technology, Electronics and Communication Engineering, and Mechanical Engineering. Postgraduate programs include MBA and MCA. The Department of Artificial Intelligence and Data Science handles AI-focused undergraduate coursework, labs, and project mentoring.
+
+Fees
+The indicative annual tuition fee for B.Tech programs is INR 145,000. The annual tuition fee for MBA is INR 168,000, and MCA is INR 132,000. Hostel and mess charges are billed separately. The admissions office publishes the final fee schedule before counseling begins.
+
+Examinations
+The academic year follows a semester pattern. Mid-semester assessments are typically conducted in September and February. End-semester examinations are usually scheduled in November and April. Exact timetables are issued by the Controller of Examinations through official notices.
+
+Facilities
+Students have access to a digital library, Wi-Fi-enabled classrooms, AI and robotics labs, central computing facilities, hostel accommodation, cafeteria services, sports grounds, medical support, and career development workshops.
+
+Scholarships
+Merit scholarships are available for high-performing entrance applicants. Need-based assistance may be considered after document verification. Students can contact the scholarship cell for eligibility review and application deadlines.
+
+Required Documents
+Applicants should keep mark sheets, entrance scorecards, government photo ID, passport-size photographs, transfer or migration certificates where applicable, category certificates if applicable, and payment receipts ready for verification.
+
+Contact Information
+Admissions Office
+Email: admissions@campusquery-example.edu
+Phone: +91-20-5555-0142
+Working Hours: Monday to Saturday, 10:00 AM to 5:00 PM
+
+Scholarship Cell
+Email: scholarships@campusquery-example.edu
+Phone: +91-20-5555-0178
+

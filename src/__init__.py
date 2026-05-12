@@ -1,0 +1,2 @@
+"""CampusQuery AI application package."""
+
